@@ -1036,3 +1036,36 @@ main p,
     text-align: center;
     text-align-last: center;
 }
+/* ======================================
+   CERTIFICATE LINK
+====================================== */
+
+.certificate-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 16px;
+  padding: 11px 18px;
+
+  color: #59cfff;
+  background: rgba(89, 207, 255, 0.08);
+
+  border: 1px solid rgba(89, 207, 255, 0.35);
+  border-radius: 6px;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.certificate-link:hover {
+  color: #080b0f;
+  background: #59cfff;
+  border-color: #59cfff;
+
+  transform: translateY(-2px);
+}
