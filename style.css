@@ -1142,3 +1142,12 @@ main p,
     }
 
 }
+/* ======================================
+   KONSISTENSI INFORMASI PROFIL
+====================================== */
+
+.about-row span:last-child {
+    font-weight: 500;
+    color: #e5e7eb;
+    letter-spacing: 0.3px;
+}
