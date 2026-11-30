@@ -1069,3 +1069,76 @@ main p,
 
   transform: translateY(-2px);
 }
+/* ======================================
+   PERBAIKAN TAMPILAN MOBILE
+====================================== */
+
+@media (max-width: 520px) {
+
+    /* STATISTIK */
+    .quick-stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        width: 100%;
+        margin-top: 32px;
+    }
+
+    .quick-stats > div {
+        min-width: 0;
+    }
+
+    .quick-stats strong {
+        display: block;
+        font-size: 24px;
+        line-height: 1.2;
+    }
+
+    .quick-stats span {
+        display: block;
+        font-size: 10px;
+        line-height: 1.5;
+        letter-spacing: 0.5px;
+        overflow-wrap: break-word;
+    }
+
+    /* KARTU PROFIL */
+    .hero-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 24px 18px;
+        margin-top: 32px;
+    }
+
+    /* FOTO PROFIL */
+    .avatar-placeholder {
+        width: 100%;
+        max-width: 260px;
+        height: 260px;
+        margin: 0 auto 24px;
+        overflow: hidden;
+    }
+
+    .avatar-placeholder img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 40%;
+    }
+
+    /* KETERANGAN PROFIL */
+    .hero-role {
+        text-align: center;
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    /* STATUS KARIER */
+    .status {
+        font-size: 10px;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+}
